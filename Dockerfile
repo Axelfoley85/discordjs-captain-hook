@@ -21,7 +21,7 @@ RUN chown captain-hook:captain-hook /captain-hook -R
 USER captain-hook
 
 RUN cd /captain-hook && \
-    npm install
+    npm install --foreground-scripts
 
 ENV ENVIRONMENT=${ENVIRONMENT}
 
