@@ -1,6 +1,6 @@
 # FROM debian:latest
 #FROM ubuntu:22.04
-FROM node:24
+FROM node:26
 
 ENV LC_ALL=C.UTF-8 \
     LANG=C.UTF-8 \
