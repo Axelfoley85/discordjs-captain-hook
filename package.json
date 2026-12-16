@@ -16,7 +16,7 @@
   "license": "ISC",
   "dependencies": {
     "@discordjs/rest": "^2.6.3",
-    "discord-api-types": "^0.38.62",
+    "discord-api-types": "^0.38.63",
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "node-cron": "^4.6.0",
