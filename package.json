@@ -19,7 +19,7 @@
     "discord-api-types": "^0.38.64",
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
-    "node-cron": "^4.6.0",
+    "node-cron": "^4.6.2",
     "sequelize": "^6.37.8",
     "sequelize-cli": "^6.6.5",
     "sqlite3": "npm:sqlite3-compat@^0.1.0"
